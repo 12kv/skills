@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ae527da-12cf-4623-95da-5b61be69d7ce",
+  "path": "house-plan-designer",
+  "path_key": "house-plan-designer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "zwd11/house-plan-designer/house-plan-designer",
+    "subpath": null,
+    "branch": null
+  }
+}
