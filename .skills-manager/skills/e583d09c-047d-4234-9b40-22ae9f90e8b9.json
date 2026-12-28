@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "avdlee/swiftui-agent-skill/swiftui-expert-skill",
     "subpath": "swiftui-expert-skill",
-    "branch": null
+    "branch": null,
+    "revision": "62bd760f005093d1e2e4de5db156e456a5f96400"
   }
 }

@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "anthropics/skills/frontend-design",
     "subpath": "skills/frontend-design",
-    "branch": null
+    "branch": null,
+    "revision": "1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064"
   }
 }

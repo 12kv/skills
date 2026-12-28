@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "avdlee/core-data-agent-skill/core-data-expert",
     "subpath": "core-data-expert",
-    "branch": null
+    "branch": null,
+    "revision": "855ca7d0df50e82b00c12881dd9cd23c19ef5f49"
   }
 }

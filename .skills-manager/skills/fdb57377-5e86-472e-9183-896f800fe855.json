@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "github/awesome-copilot/sql-code-review",
     "subpath": "skills/sql-code-review",
-    "branch": null
+    "branch": null,
+    "revision": "dc0083dbe22133bfa7ce3500dee85e187e0cd47a"
   }
 }

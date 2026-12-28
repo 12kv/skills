@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "wechat-miniprogram/skyline-skills/skyline-scroll-api",
     "subpath": "skills/skyline-scroll-api",
-    "branch": null
+    "branch": null,
+    "revision": "ca0a3b3a1a0e60de01c7f8bc35e4e2055a36f76e"
   }
 }

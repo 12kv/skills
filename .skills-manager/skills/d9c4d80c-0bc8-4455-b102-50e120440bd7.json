@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "mattpocock/skills/diagnosing-bugs",
     "subpath": "skills/engineering/diagnosing-bugs",
-    "branch": null
+    "branch": null,
+    "revision": "5863806dd4e15c63174bee4e7515a4256792ecfa"
   }
 }

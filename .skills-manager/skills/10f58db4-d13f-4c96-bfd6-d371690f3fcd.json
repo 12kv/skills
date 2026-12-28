@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "android/skills/android-cli",
     "subpath": "devtools/android-cli",
-    "branch": null
+    "branch": null,
+    "revision": "b1f707d90904129b5972b3cc6436b568583effe5"
   }
 }

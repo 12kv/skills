@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "alinaqi/maggy/android-kotlin",
     "subpath": "skills/android-kotlin",
-    "branch": null
+    "branch": null,
+    "revision": "55aabe2493627e1de9cd09459d555181d66f3111"
   }
 }

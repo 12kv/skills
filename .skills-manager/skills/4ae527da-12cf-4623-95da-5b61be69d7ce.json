@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "zwd11/house-plan-designer/house-plan-designer",
     "subpath": null,
-    "branch": null
+    "branch": null,
+    "revision": "dd5a61070ea0a251fb13a141cd9a282be36fd292"
   }
 }

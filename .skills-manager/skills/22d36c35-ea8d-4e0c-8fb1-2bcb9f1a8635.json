@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "wshobson/agents/mobile-android-design",
     "subpath": "plugins/ui-design/skills/mobile-android-design",
-    "branch": null
+    "branch": null,
+    "revision": "9c61ab243def98f72da12abd41cfcf5bcd91af9d"
   }
 }

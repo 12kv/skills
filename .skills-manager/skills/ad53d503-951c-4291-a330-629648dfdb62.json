@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "mattpocock/skills/domain-modeling",
     "subpath": "skills/engineering/domain-modeling",
-    "branch": null
+    "branch": null,
+    "revision": "c55ee46073ed923f86ce59a5eb3b6d895095d1b7"
   }
 }

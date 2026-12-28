@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "gourdbaby/wechat-miniprogram-skill/wechat-miniprogram-skill",
     "subpath": null,
-    "branch": null
+    "branch": null,
+    "revision": "36bd11b412117d71b07747ad2fda1115c00afe59"
   }
 }

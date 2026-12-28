@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "avdlee/swift-testing-agent-skill/swift-testing-expert",
     "subpath": "swift-testing-expert",
-    "branch": null
+    "branch": null,
+    "revision": "798e9b1a2bcac164d4f0c781908199e754f0bab6"
   }
 }

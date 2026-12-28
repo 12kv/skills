@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "avdlee/swift-concurrency-agent-skill/swift-concurrency",
     "subpath": "swift-concurrency",
-    "branch": null
+    "branch": null,
+    "revision": "3b1580d8398e0b5408b3bf0bada0e941a1cfc642"
   }
 }

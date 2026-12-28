@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "android/skills/r8-analyzer",
     "subpath": "performance/r8-analyzer",
-    "branch": null
+    "branch": null,
+    "revision": "95ea931a1ad8f9b2be132ae0cfb2aad964d71118"
   }
 }
