@@ -4,8 +4,11 @@
   "skill_id": "4ae527da-12cf-4623-95da-5b61be69d7ce",
   "sort_order": 0,
   "tools": {
+    "antigravity": false,
     "codebuddy": true,
     "codex": true,
+    "deepseek_harness": true,
+    "grok": true,
     "opencode": true
   }
 }
