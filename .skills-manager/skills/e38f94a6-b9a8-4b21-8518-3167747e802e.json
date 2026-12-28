@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "skill_id": "e38f94a6-b9a8-4b21-8518-3167747e802e",
+  "path": "game-studio",
+  "path_key": "game-studio",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "zseven-w/dsh-game-studio/game-studio",
+    "subpath": "skills/game-studio",
+    "branch": null,
+    "revision": "b1da6dce35a862783bf301c6c01eb146bcd53f31"
+  }
+}
